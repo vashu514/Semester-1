@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Navbar</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #f4f6f8;
+      color: #111827;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    /* Logo */
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      text-decoration: none;
+      color: #111827;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    /* Nav links */
+    .nav-links {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 8px 12px;
+      text-decoration: none;
+      color: #111827;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      background: #f3f4f6;
+    }
+
+    /* Search box */
+    .search-box {
+      flex: 1;
+      max-width: 380px;
+      display: flex;
+      align-items: center;
+      background: #f3f4f6;
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      padding: 4px 6px 4px 14px;
+    }
+
+    .search-box input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      background: transparent;
+      font-size: 0.92rem;
+      color: #111827;
+      outline: none;
+    }
+
+    .search-box button {
+      border: 0;
+      background: #111827;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Shopping cart */
+    .cart-btn {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      background: #111827;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .cart-count {
+      background: #ffffff;
+      color: #111827;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    /* Mobile menu toggle (CSS-only checkbox hack) */
+    #menu-toggle {
+      display: none;
+    }
+
+    .menu-btn {
+      display: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      padding: 4px 8px;
+      user-select: none;
+    }
+
+    @media (max-width: 900px) {
+      .menu-btn {
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        order: 4;
+        padding-top: 8px;
+        border-top: 1px solid #e5e7eb;
+      }
+
+      #menu-toggle:checked ~ .nav-links {
+        display: flex;
+      }
+
+      .nav-inner {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .search-box {
+        order: 5;
+        flex-basis: 100%;
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation">☰</label>
+      <a href="#home" class="logo">BrandLogo</a>
+
+      <input type="checkbox" id="menu-toggle" />
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+
+      <form class="search-box" action="#search" method="get">
+        <input type="search" name="q" placeholder="Search products..." aria-label="Search products" />
+        <button type="submit">Search</button>
+      </form>
+
+      <a href="#cart" class="cart-btn">
+        <span>Cart</span>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+</body>
+</html>
+<h3>Name - Vashu Tyagi</h3>
+<h3>Admission No.- 2026B01010975</h3>
+<h3> CSE'15</h3>
